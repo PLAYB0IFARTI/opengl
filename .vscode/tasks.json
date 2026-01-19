@@ -1,0 +1,43 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "shell",
+			"label": "C/C++: g++.exe build active file",
+			"command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
+			"args": [
+				"main.cpp",
+				"C:\\vsclibs\\glad\\src\\glad.c",
+				"-IC:\\vsclibs\\glad\\include",
+				"-IC:\\vsclibs\\glfw\\glfw\\include",
+				"-LC:\\vsclibs\\glfw\\glfw\\lib-mingw-w64",
+				"-lglfw3",
+				"-lopengl32",
+				"-lgdi32",
+				"-mconsole",
+				"-o",
+				"app.exe",
+				";",
+				".\\app.exe"
+
+				/*"-fdiagnostics-color=always",
+				"-g",
+				"${file}",
+				"-o",
+				"${fileDirname}\\${fileBasenameNoExtension}.exe"*/
+			],
+			"options": {
+				"cwd": "${fileDirname}"
+			},
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"detail": "compiler: C:\\msys64\\ucrt64\\bin\\g++.exe"
+		}
+		
+	]
+}
